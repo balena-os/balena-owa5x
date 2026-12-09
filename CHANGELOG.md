@@ -1,6 +1,11 @@
 # v2.107.5
 ## (2023-01-09)
 
+# v9.3.4+rev2
+## (2026-12-09)
+
+* Update layers/meta-openembedded to 4cfdccb464215941c86909ed2539908d6e264adb [balena-renovate[bot]]
+
 # v9.3.4+rev1
 ## (2026-12-09)
 
