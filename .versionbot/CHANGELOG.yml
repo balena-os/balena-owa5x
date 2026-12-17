@@ -1,4 +1,30 @@
 - commits:
+    - subject: Update layers/meta-balena to d095ac89ea1800578f2ec10443c4d027d532f425
+      hash: 226fdce1fe0d89289bf979c4be61bba47e5c2296
+      body: Update layers/meta-balena
+      footer:
+        Changelog-entry: Update layers/meta-balena to d095ac89ea1800578f2ec10443c4d027d532f425
+        changelog-entry: Update layers/meta-balena to d095ac89ea1800578f2ec10443c4d027d532f425
+      author: balena-renovate[bot]
+      nested:
+        - commits:
+            - subject: Update balena-engine to mlkem768 version
+              hash: 0c6d3cbf4706fa7e4d7286d645175d9ba88bd646
+              body: ""
+              footer:
+                Change-type: patch
+                change-type: patch
+                Signed-off-by: Harald Fischer <harald@balena.io>
+                signed-off-by: Harald Fischer <harald@balena.io>
+              author: Harald Fischer
+              nested: []
+          version: meta-balena-9.4.3
+          title: ""
+          date: 2026-12-16T20:04:01.504Z
+  version: 9.4.3
+  title: ""
+  date: 2026-12-17T14:39:50.245Z
+- commits:
     - subject: Update layers/poky to 682da15addebe9292c26e9d0f3877fd2712fa7b5
       hash: a4f49f4681f1b6c943b39896b3915b4d98d45802
       body: Update layers/poky
