@@ -1,4 +1,42 @@
 - commits:
+    - subject: Update balena-yocto-scripts to 1ddf6d9da221f865cbd5c06316c102dc12d9c562
+      hash: fe7a5121aee7e40bf739533b81f1f5d8a6ff3cf3
+      body: Update balena-yocto-scripts
+      footer:
+        Changelog-entry: Update balena-yocto-scripts to 1ddf6d9da221f865cbd5c06316c102dc12d9c562
+        changelog-entry: Update balena-yocto-scripts to 1ddf6d9da221f865cbd5c06316c102dc12d9c562
+      author: balena-renovate[bot]
+      nested:
+        - commits:
+            - subject: "yocto-build-deploy: Drop run scripts from build logs and check for the
+                signing key"
+              hash: 579b1e2f929ee37d595420ac33e14f17e607d9c2
+              body: >
+                Bitbake expands variables, including credentials, into the run.*
+                task
+
+                scripts. They are reproducible locally, so stop uploading them.
+
+
+                Check the remaining logs for SIGN_API_KEY before the upload. A
+                match
+
+                fails the step, lists only the file paths, and blocks the
+                upload.
+              footer:
+                Change-type: patch
+                change-type: patch
+                Signed-off-by: Kyle Harding <kyle@balena.io>
+                signed-off-by: Kyle Harding <kyle@balena.io>
+              author: Kyle Harding
+              nested: []
+          version: balena-yocto-scripts-1.45.1
+          title: ""
+          date: 2026-12-18T10:01:54.773Z
+  version: 9.4.3+rev2
+  title: ""
+  date: 2026-12-18T16:42:20.321Z
+- commits:
     - subject: Update balena-yocto-scripts to 39f8e18ebeb07aa7a8dbcaaa48bf3e3ae053c44e
       hash: e99345ed1c50f1a9651a203d5d750925d3a02872
       body: Update balena-yocto-scripts
