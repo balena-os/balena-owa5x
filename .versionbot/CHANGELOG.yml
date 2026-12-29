@@ -1,4 +1,43 @@
 - commits:
+    - subject: Update balena-yocto-scripts to 2cc58c53756631b59ebd01df7f5f879e6bc1da4d
+      hash: 38d0b4e9be40395289c7102c252de6fcee974d31
+      body: Update balena-yocto-scripts
+      footer:
+        Changelog-entry: Update balena-yocto-scripts to 2cc58c53756631b59ebd01df7f5f879e6bc1da4d
+        changelog-entry: Update balena-yocto-scripts to 2cc58c53756631b59ebd01df7f5f879e6bc1da4d
+      author: balena-renovate[bot]
+      nested:
+        - commits:
+            - subject: Update aws/aws-cli to v2.44.9
+              hash: 9c52677ffe21b2f1459efd47f9799ca99b23db62
+              body: |
+                Update aws/aws-cli from 2.41.2 to 2.44.9
+              footer:
+                Change-type: patch
+                change-type: patch
+              author: balena-renovate[bot]
+              nested: []
+          version: balena-yocto-scripts-1.45.3
+          title: ""
+          date: 2026-12-28T22:06:59.740Z
+        - commits:
+            - subject: Update BALENA_CLI_VERSION to v26.1.1
+              hash: 01ca254c36020bd9404e2ff74b549e6fdf684b91
+              body: >
+                This version includes support for profiles on `balena-deploy`
+                and  runtime property parsing.
+              footer:
+                Change-type: patch
+                change-type: patch
+              author: Kyle Harding
+              nested: []
+          version: balena-yocto-scripts-1.45.2
+          title: ""
+          date: 2026-12-24T15:08:02.106Z
+  version: 9.4.7+rev1
+  title: ""
+  date: 2026-12-29T02:42:46.583Z
+- commits:
     - subject: Update layers/meta-balena to 8b6f50142517978783d1da21b62c3e8571e9179d
       hash: 3e5ce32e4cc3114577e84878e4a01c66f7c631fc
       body: Update layers/meta-balena

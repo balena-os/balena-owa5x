@@ -1,6 +1,26 @@
 # v2.107.5
 ## (2023-01-09)
 
+# v9.4.7+rev1
+## (2026-12-29)
+
+
+<details>
+<summary> Update balena-yocto-scripts to 2cc58c53756631b59ebd01df7f5f879e6bc1da4d [balena-renovate[bot]] </summary>
+
+> ## balena-yocto-scripts-1.45.3
+> ### (2026-12-28)
+> 
+> * Update aws/aws-cli to v2.44.9 [balena-renovate[bot]]
+> 
+> ## balena-yocto-scripts-1.45.2
+> ### (2026-12-24)
+> 
+> * Update BALENA_CLI_VERSION to v26.1.1 [Kyle Harding]
+> 
+
+</details>
+
 # v9.4.7
 ## (2026-12-23)
 
