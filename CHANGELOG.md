@@ -1,6 +1,21 @@
 # v2.107.5
 ## (2023-01-09)
 
+# v9.4.8
+## (2026-12-29)
+
+
+<details>
+<summary> Update layers/meta-balena to 2d1e73a460b8ac2f9eb8afb529ce3a4f0fbdaa4e [balena-renovate[bot]] </summary>
+
+> ## meta-balena-9.4.8
+> ### (2026-12-29)
+> 
+> * fix verification of KERNEL_CERT during flashing [Yann CARDAILLAC]
+> 
+
+</details>
+
 # v9.4.7+rev2
 ## (2026-12-29)
 
